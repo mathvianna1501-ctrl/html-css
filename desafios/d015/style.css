@@ -32,6 +32,9 @@ section#telefone {
     background: url(./pacote-d013/imagens/frame-iphone.png) no-repeat center ;
 }
 
-section#redes-sociais{
-
+iframe#tela{
+    position: relative;
+    top:116px;
+    width: 265px;
+    height: 471px;
 }
